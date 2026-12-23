@@ -1,0 +1,33 @@
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code Settings
+.vscode/
+
+# Temporary Files
+*.tmp
+*.log
+*.bak
+
+# Backup Files
+*~
+*.swp
+*.swo
+
+# Environment Variables
+.env
+.env.local
+
+# Dependencies (if added in future)
+node_modules/
+
+# Build and Distribution Files
+dist/
+build/
+
+# Debug Files
+npm-debug.log*
+yarn-debug.log*

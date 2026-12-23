@@ -1,0 +1,28 @@
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code Settings
+.vscode/
+
+# Temporary Files
+*.tmp
+*.log
+*.bak
+
+# Node.js Dependencies (for future projects)
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+
+# Build and Distribution Files
+dist/
+build/
+
+# Python Cache (for future projects)
+__pycache__/
+*.pyc

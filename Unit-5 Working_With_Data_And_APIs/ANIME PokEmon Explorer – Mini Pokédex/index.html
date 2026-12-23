@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pokémon Explorer | Mini Pokédex</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>Pokémon Explorer</h1>
+        <p>Explore the world of Pokémon!</p>
+    </header>
+
+    <!-- Main Section -->
+    <main class="container">
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <h2>Find Your Pokémon</h2>
+
+            <form id="searchForm">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Enter Pokémon name or ID..."
+                    autocomplete="off"
+                >
+
+                <button type="submit" id="searchBtn">
+                    Search
+                </button>
+
+            </form>
+
+            <button type="button" id="showAllBtn" class="show-all-btn">
+                Explore All Pokémon
+            </button>
+
+        </section>
+
+        <!-- Message Section -->
+        <p id="message" class="message" aria-live="polite">
+            Loading Pokémon...
+        </p>
+
+        <!-- Pokémon Cards Section -->
+        <section id="pokemonContainer" class="pokemon-container">
+
+        </section>
+
+        <!-- Pagination Section -->
+        <div class="pagination">
+
+            <button id="prevBtn" disabled>
+                Previous
+            </button>
+
+            <span id="pageNumber">Page 1</span>
+
+            <button id="nextBtn">
+                Next
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Pokémon Explorer | Mini Pokédex</p>
+        <p>Powered by PokeAPI</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

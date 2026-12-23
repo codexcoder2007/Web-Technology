@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Rungta International Skills University</h1>
+        <h2>Student Registration Portal</h2>
+        <p>Welcome to our college registration page.</p>
+    </header>
+
+    <hr>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#about">About Us</a> |
+        <a href="#registration">Registration Form</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Our College</h2>
+
+            <article>
+                <p>
+                    Rungta International Skills University is an educational institution
+                    that provides technical and professional education.
+                    Our aim is to develop skilled and knowledgeable students.
+                </p>
+            </article>
+
+            <h3>Facilities Available</h3>
+
+            <ul>
+                <li>Computer Labs</li>
+                <li>Library</li>
+                <li>Sports Facilities</li>
+                <li>Wi-Fi Campus</li>
+            </ul>
+
+            <h3>Admission Process</h3>
+
+            <ol>
+                <li>Fill out the registration form.</li>
+                <li>Submit the required details.</li>
+                <li>Verify your documents.</li>
+                <li>Complete the admission process.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Registration Form Section -->
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <!-- Personal Details -->
+                <fieldset>
+                    <legend>Personal Details</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name" required>
+                    <br><br>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                    <br><br>
+
+                    <label>Gender:</label>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <br>
+
+                <!-- Contact Details -->
+                <fieldset>
+                    <legend>Contact Details</legend>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email" required>
+                    <br><br>
+
+                    <label for="phone">Mobile Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter mobile number" required>
+                    <br><br>
+
+                    <label for="address">Address:</label>
+                    <textarea id="address" name="address"
+                              rows="4" cols="30"
+                              placeholder="Enter your address"></textarea>
+                </fieldset>
+
+                <br>
+
+                <!-- Academic Details -->
+                <fieldset>
+                    <legend>Academic Details</legend>
+
+                    <label for="roll">Roll Number:</label>
+                    <input type="text" id="roll" name="roll">
+                    <br><br>
+
+                    <label for="course">Select Course:</label>
+                    <select id="course" name="course" required>
+                        <option value="">--Select Course--</option>
+                        <option value="CSE">Computer Science Engineering</option>
+                        <option value="AIML">CSE (AI & ML)</option>
+                        <option value="ECE">Electronics Engineering</option>
+                        <option value="ME">Mechanical Engineering</option>
+                    </select>
+                    <br><br>
+
+                    <label for="year">Academic Year:</label>
+                    <input type="number" id="year" name="year"
+                           min="1" max="4">
+                    <br><br>
+
+                    <label for="qualification">Previous Qualification:</label>
+                    <input type="text" id="qualification"
+                           name="qualification">
+                </fieldset>
+
+                <br>
+
+                <!-- Interests Section -->
+                <fieldset>
+                    <legend>Interests and Hobbies</legend>
+
+                    <input type="checkbox" id="coding" name="interest"
+                           value="Coding">
+                    <label for="coding">Coding</label>
+
+                    <input type="checkbox" id="sports" name="interest"
+                           value="Sports">
+                    <label for="sports">Sports</label>
+
+                    <input type="checkbox" id="music" name="interest"
+                           value="Music">
+                    <label for="music">Music</label>
+
+                    <input type="checkbox" id="reading" name="interest"
+                           value="Reading">
+                    <label for="reading">Reading</label>
+                </fieldset>
+
+                <br>
+
+                <!-- Declaration -->
+                <fieldset>
+                    <legend>Declaration</legend>
+
+                    <input type="checkbox" id="declaration"
+                           name="declaration" required>
+                    <label for="declaration">
+                        I declare that all the information provided
+                        above is correct.
+                    </label>
+                </fieldset>
+
+                <br>
+
+                <!-- Form Buttons -->
+                <input type="submit" value="Submit Registration">
+                <input type="reset" value="Reset Form">
+
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- Courses Table -->
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <table border="1">
+                <caption>Engineering Courses</caption>
+
+                <thead>
+                    <tr>
+                        <th>Course ID</th>
+                        <th>Course Name</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Computer Science Engineering</td>
+                        <td>4 Years</td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>CSE (AI & ML)</td>
+                        <td>4 Years</td>
+                    </tr>
+
+                    <tr>
+                        <td>103</td>
+                        <td>Electronics Engineering</td>
+                        <td>4 Years</td>
+                    </tr>
+
+                    <tr>
+                        <td>104</td>
+                        <td>Mechanical Engineering</td>
+                        <td>4 Years</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Useful Links -->
+        <aside>
+            <h2>Useful Educational Links</h2>
+
+            <ul>
+                <li>
+                    <a href="https://www.google.com" target="_blank">
+                        Google
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.ugc.gov.in" target="_blank">
+                        UGC
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.aicte-india.org" target="_blank">
+                        AICTE
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Rungta International Skills University</p>
+        <p>Bhilai, Chattisgarh</p>
+
+        <p>
+            Email:
+            <a href="mailto:info@abccollege.com">
+                info@Rungtacollege.com
+            </a>
+        </p>
+
+        <p>
+            Phone:
+            <a href="tel:+911234567890">
+                +91 1234567890
+            </a>
+        </p>
+
+        <p>
+            <small>
+                &copy; 2026 Rungta International Skills University.
+                All Rights Reserved.
+            </small>
+        </p>
+
+        <a href="#top">Back to Top</a>
+    </footer>
+
+</body>
+</html>

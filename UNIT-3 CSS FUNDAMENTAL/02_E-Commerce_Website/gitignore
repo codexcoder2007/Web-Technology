@@ -1,0 +1,24 @@
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code Settings
+.vscode/
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+
+# Backup Files
+*.bak
+*.old
+*~
+
+# IDE Files
+.idea/
+
+# System Files
+$RECYCLE.BIN/
